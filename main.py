@@ -4,6 +4,7 @@ def main():
 
 
 
+
+print("word")
+
 print("hello")
-
-
